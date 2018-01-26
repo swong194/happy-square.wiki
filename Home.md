@@ -1,5 +1,19 @@
 Welcome to the happy-square wiki!
 
+# Functionality and MVPs
+-  Users can click or drag their mouse to trigger audio and visual effects
+-  Effects are randomized to create unique experiences
+
+# Wireframes
+
+![happy-square-wireframe](https://i.imgur.com/qUR4NSf.png)
+
+#Technologies
+
+Vanilla Javascript for overall structure and effects logic
+HTML5 canvas for user interface and DOM manipulation
+Webpack to bundle dependent scripts
+
 # Timeline
 
 ## Day 1
